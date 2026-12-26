@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="460" viewBox="0 0 460 460" role="img" aria-label="Lenguajes más usados: TypeScript 47.8%, JavaScript 22.2%, Python 7.1%, PHP 5.5%, HTML 4.2%, Rust 4.0%, CSS 3.0%, C# 2.0%, Otros 4.3%">
+  <title>Lenguajes más usados</title>
+  <rect x="0.5" y="0.5" width="459" height="459" rx="14" fill="#0d1117" stroke="#30363d"/>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="24" y="38" font-size="18" font-weight="700" fill="#f2575b">Lenguajes más usados</text>
+    <circle cx="122" cy="255" r="80" fill="none" stroke="#161b22" stroke-width="36"/>
+    <circle cx="122" cy="255" r="80" fill="none" stroke="#3178c6" stroke-width="36" stroke-dasharray="0 502.65" stroke-dashoffset="-0.00" transform="rotate(-90 122 255)">
+      <animate attributeName="stroke-dasharray" from="0 502.65" to="238.43 264.22" dur="0.7s" begin="0.00s" fill="freeze"/>
+    </circle>
+    <circle cx="122" cy="255" r="80" fill="none" stroke="#f1e05a" stroke-width="36" stroke-dasharray="0 502.65" stroke-dashoffset="-240.03" transform="rotate(-90 122 255)">
+      <animate attributeName="stroke-dasharray" from="0 502.65" to="109.92 392.74" dur="0.7s" begin="0.15s" fill="freeze"/>
+    </circle>
+    <circle cx="122" cy="255" r="80" fill="none" stroke="#4584b6" stroke-width="36" stroke-dasharray="0 502.65" stroke-dashoffset="-351.55" transform="rotate(-90 122 255)">
+      <animate attributeName="stroke-dasharray" from="0 502.65" to="33.86 468.80" dur="0.7s" begin="0.30s" fill="freeze"/>
+    </circle>
+    <circle cx="122" cy="255" r="80" fill="none" stroke="#8892bf" stroke-width="36" stroke-dasharray="0 502.65" stroke-dashoffset="-387.01" transform="rotate(-90 122 255)">
+      <animate attributeName="stroke-dasharray" from="0 502.65" to="25.98 476.67" dur="0.7s" begin="0.45s" fill="freeze"/>
+    </circle>
+    <circle cx="122" cy="255" r="80" fill="none" stroke="#e34c26" stroke-width="36" stroke-dasharray="0 502.65" stroke-dashoffset="-414.59" transform="rotate(-90 122 255)">
+      <animate attributeName="stroke-dasharray" from="0 502.65" to="19.67 482.99" dur="0.7s" begin="0.60s" fill="freeze"/>
+    </circle>
+    <circle cx="122" cy="255" r="80" fill="none" stroke="#14b8a6" stroke-width="36" stroke-dasharray="0 502.65" stroke-dashoffset="-435.86" transform="rotate(-90 122 255)">
+      <animate attributeName="stroke-dasharray" from="0 502.65" to="18.37 484.28" dur="0.7s" begin="0.75s" fill="freeze"/>
+    </circle>
+    <circle cx="122" cy="255" r="80" fill="none" stroke="#9b6dd6" stroke-width="36" stroke-dasharray="0 502.65" stroke-dashoffset="-455.83" transform="rotate(-90 122 255)">
+      <animate attributeName="stroke-dasharray" from="0 502.65" to="13.54 489.12" dur="0.7s" begin="0.90s" fill="freeze"/>
+    </circle>
+    <circle cx="122" cy="255" r="80" fill="none" stroke="#3fae2a" stroke-width="36" stroke-dasharray="0 502.65" stroke-dashoffset="-470.97" transform="rotate(-90 122 255)">
+      <animate attributeName="stroke-dasharray" from="0 502.65" to="8.27 494.38" dur="0.7s" begin="1.05s" fill="freeze"/>
+    </circle>
+    <circle cx="122" cy="255" r="80" fill="none" stroke="#8b949e" stroke-width="36" stroke-dasharray="0 502.65" stroke-dashoffset="-480.84" transform="rotate(-90 122 255)">
+      <animate attributeName="stroke-dasharray" from="0 502.65" to="20.21 482.44" dur="0.7s" begin="1.20s" fill="freeze"/>
+    </circle>
+    <text x="122" y="253" font-size="13" fill="#8b949e" text-anchor="middle">% del código</text>
+    <text x="122" y="271" font-size="13" fill="#8b949e" text-anchor="middle">en mis repos</text>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.30s" fill="freeze"/>
+      <rect x="236" y="139" width="12" height="12" rx="3" fill="#3178c6"/>
+      <text x="258" y="150" font-size="15" fill="#e6edf3">TypeScript</text>
+      <text x="436" y="150" font-size="15" fill="#f2959a" text-anchor="end" font-weight="600">47.8%</text>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.45s" fill="freeze"/>
+      <rect x="236" y="169" width="12" height="12" rx="3" fill="#f1e05a"/>
+      <text x="258" y="180" font-size="15" fill="#e6edf3">JavaScript</text>
+      <text x="436" y="180" font-size="15" fill="#f2959a" text-anchor="end" font-weight="600">22.2%</text>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.60s" fill="freeze"/>
+      <rect x="236" y="199" width="12" height="12" rx="3" fill="#4584b6"/>
+      <text x="258" y="210" font-size="15" fill="#e6edf3">Python</text>
+      <text x="436" y="210" font-size="15" fill="#f2959a" text-anchor="end" font-weight="600">7.1%</text>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.75s" fill="freeze"/>
+      <rect x="236" y="229" width="12" height="12" rx="3" fill="#8892bf"/>
+      <text x="258" y="240" font-size="15" fill="#e6edf3">PHP</text>
+      <text x="436" y="240" font-size="15" fill="#f2959a" text-anchor="end" font-weight="600">5.5%</text>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.90s" fill="freeze"/>
+      <rect x="236" y="259" width="12" height="12" rx="3" fill="#e34c26"/>
+      <text x="258" y="270" font-size="15" fill="#e6edf3">HTML</text>
+      <text x="436" y="270" font-size="15" fill="#f2959a" text-anchor="end" font-weight="600">4.2%</text>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1.05s" fill="freeze"/>
+      <rect x="236" y="289" width="12" height="12" rx="3" fill="#14b8a6"/>
+      <text x="258" y="300" font-size="15" fill="#e6edf3">Rust</text>
+      <text x="436" y="300" font-size="15" fill="#f2959a" text-anchor="end" font-weight="600">4.0%</text>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1.20s" fill="freeze"/>
+      <rect x="236" y="319" width="12" height="12" rx="3" fill="#9b6dd6"/>
+      <text x="258" y="330" font-size="15" fill="#e6edf3">CSS</text>
+      <text x="436" y="330" font-size="15" fill="#f2959a" text-anchor="end" font-weight="600">3.0%</text>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1.35s" fill="freeze"/>
+      <rect x="236" y="349" width="12" height="12" rx="3" fill="#3fae2a"/>
+      <text x="258" y="360" font-size="15" fill="#e6edf3">C&#35;</text>
+      <text x="436" y="360" font-size="15" fill="#f2959a" text-anchor="end" font-weight="600">2.0%</text>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1.50s" fill="freeze"/>
+      <rect x="236" y="379" width="12" height="12" rx="3" fill="#8b949e"/>
+      <text x="258" y="390" font-size="15" fill="#e6edf3">Otros</text>
+      <text x="436" y="390" font-size="15" fill="#f2959a" text-anchor="end" font-weight="600">4.3%</text>
+    </g>
+  </g>
+</svg>
